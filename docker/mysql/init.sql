@@ -1,0 +1,8 @@
+CREATE DATABASE IF NOT EXISTS orderpay_user;
+CREATE DATABASE IF NOT EXISTS orderpay_product;
+CREATE DATABASE IF NOT EXISTS orderpay_inventory;
+CREATE DATABASE IF NOT EXISTS orderpay_order;
+CREATE DATABASE IF NOT EXISTS orderpay_payment;
+CREATE DATABASE IF NOT EXISTS orderpay_fulfillment;
+CREATE DATABASE IF NOT EXISTS orderpay_notification;
+CREATE DATABASE IF NOT EXISTS orderpay_audit;
